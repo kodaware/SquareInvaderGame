@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SquareInvader/SquareInvader.vcxproj" Id="c72a4040-df99-489c-9544-8800dfd2ea1d" />
+</Solution>
